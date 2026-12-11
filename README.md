@@ -54,6 +54,20 @@ The application follows the Model-View-ViewModel (MVVM) architecture.
 
 Developed as part of Android Application Development coursework to practise modern Android development, application architecture, UI state management, navigation and input validation.
 
+## 📸 App Screenshots
+
+| Cashier Home | Manager Panel |
+|---|---|
+| ![Cashier Home](Homescreen.png) | ![Manager Panel](manager%20panel.png) |
+
+| Restock Inventory | Purchase Details |
+|---|---|
+| ![Restock](Restock%20screen.png) | ![Purchase Details](Purchase%20details.png) |
+
+### Purchase History
+
+![Purchase History](purchase%20history.png)
+
 ## 👩‍💻 Developer
 
 **Asma Arsalan**
